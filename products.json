@@ -131,7 +131,7 @@
     "id": "A0GKH01-row9",
     "sku": "A0GKH01",
     "category": "baby",
-    "name": "純色羊毛與棉質針織嬰兒開襟外套，搭配 New Cheek 領",
+    "name": "純色羊毛與棉質針織嬰兒開襟衫，搭配 New Cheek 領",
     "nameFr": "cardigan bebe en tricot laine et coton uni a col new cheek",
     "url": "https://www.petit-bateau.fr/bebe-fille/vetements-et-accessoires/cardigans-sweatshirts-et-pulls/cardigan-bebe-en-tricot-laine-et-coton-uni-a-col-new-cheek/A0GKH01.html",
     "priceTwd": 1155,
@@ -254,7 +254,7 @@
     "id": "A0GPA01-row16",
     "sku": "A0GPA01",
     "category": "baby",
-    "name": "印有薰衣草色與多色愛心圖案的長褲寶寶斜紋布連身褲",
+    "name": "印有薰衣草色與多色愛心圖案的長褲寶寶斜紋布吊帶褲",
     "nameFr": "salopette bebe en serge jambes longues imprimee coeurs lavander multico",
     "url": "https://www.petit-bateau.fr/bebe-fille/vetements-et-accessoires/ensembles-combinaisons-et-salopettes/salopette-bebe-en-serge-jambes-longues-imprimee-coeurs-lavander-multico/A0GPA01.html",
     "priceTwd": 1050,
@@ -286,7 +286,7 @@
     "id": "A0GV204-row18",
     "sku": "A0GV204",
     "category": "baby",
-    "name": "常青色素色天鵝絨寶寶長褲",
+    "name": "寶寶純色天鵝絨長褲 常青色",
     "nameFr": "pantalon bebe en velours uni evergreen",
     "url": "https://www.petit-bateau.fr/bebe-garcon/vetements-et-accessoires/pantalons-et-shorts/pantalon-bebe-en-velours-uni-evergreen/A0GV204.html",
     "priceTwd": 819,
@@ -302,7 +302,7 @@
     "id": "A0GI401-row19",
     "sku": "A0GI401",
     "category": "baby",
-    "name": "松露色純色天鵝絨長版嬰兒連身衣",
+    "name": "松露色素色天鵝絨長版嬰兒連身裝",
     "nameFr": "combinaison longue bebe en velours uni truffe",
     "url": "https://www.petit-bateau.fr/bebe-garcon/vetements-et-accessoires/ensembles-combinaisons-et-salopettes/combinaison-longue-bebe-en-velours-uni-truffe/A0GI401.html",
     "priceTwd": 1050,
@@ -319,7 +319,7 @@
     "id": "A0H1802-row20",
     "sku": "A0H1802",
     "category": "baby",
-    "name": "長袖純色超海洋藍圖案棉質嬰兒 T 恤",
+    "name": "長袖純色棉質嬰兒 T 恤，飾有群青色圖案",
     "nameFr": "tee shirt bebe en coton manches longues uni a motif ultramarine",
     "url": "https://www.petit-bateau.fr/bebe-garcon/vetements-et-accessoires/tee-shirts-chemises-et-marinieres/tee-shirt-bebe-en-coton-manches-longues-uni-a-motif-ultramarine/A0H1802.html",
     "priceTwd": 462,
@@ -335,7 +335,7 @@
     "id": "A0GLQ01-row21",
     "sku": "A0GLQ01",
     "category": "baby",
-    "name": "柳綠與深藍條紋羊毛與棉質針織嬰兒開襟衫",
+    "name": "柳綠與深藍條紋羊毛與棉質針織嬰兒開襟毛衣",
     "nameFr": "cardigan bebe en tricot laine et coton raye ultramarine willow",
     "url": "https://www.petit-bateau.fr/bebe-garcon/vetements-et-accessoires/cardigans-et-pulls/cardigan-bebe-en-tricot-laine-et-coton-raye-ultramarine-willow/A0GLQ01.html",
     "priceTwd": 1365,
@@ -388,7 +388,7 @@
     "id": "A0GQV01-row24",
     "sku": "A0GQV01",
     "category": "boys",
-    "name": "兒童棉質運動衫，多色群青色動物印花",
+    "name": "兒童棉質運動衫，多色深藍色動物印花",
     "nameFr": "sweatshirt enfant en coton imprime animalier ultramarine multico",
     "url": "https://www.petit-bateau.fr/garcon/vetements-et-accessoires/pulls-et-sweatshirts/sweatshirt-enfant-en-coton-imprime-animalier-ultramarine-multico/A0GQV01.html",
     "priceTwd": 1470,
@@ -425,7 +425,7 @@
     "id": "A0FJN02-row26",
     "sku": "A0FJN02",
     "category": "boys",
-    "name": "兒童多色噴塗印花泳褲",
+    "name": "兒童多色噴漆印花泳褲",
     "nameFr": "short de bain enfant imprime spray multico",
     "url": "https://www.petit-bateau.fr/garcon/vetements-et-accessoires/maillots-de-bain-et-tee-shirts-anti-uv/short-de-bain-enfant-imprime-spray-multico/A0FJN02.html",
     "priceTwd": 819,
@@ -467,5 +467,421 @@
       "5Y (110 cm)"
     ],
     "image": "images/A0F0804.jpg"
+  },
+  {
+    "id": "A0GDU01-row29",
+    "sku": "A0GDU01",
+    "category": "baby",
+    "name": "素色雪巴材質嬰兒運動衫，牛奶色",
+    "nameFr": "sweatshirt bebe en sherpa unie milk",
+    "url": "https://www.petit-bateau.fr/bebe-garcon/vetements-et-accessoires/sweatshirts/sweatshirt-bebe-en-sherpa-unie-milk/A0GDU01.html",
+    "priceTwd": 1470,
+    "sizes": [
+      "6M (67 cm)",
+      "12M (74 cm)",
+      "18M (81 cm)",
+      "24M (86 cm)",
+      "36M (95 cm)"
+    ],
+    "image": "images/A0GDU01.jpg"
+  },
+  {
+    "id": "A0GHD03-row30",
+    "sku": "A0GHD03",
+    "category": "baby",
+    "name": "Laly 素色長袖天鵝絨嬰兒洋裝",
+    "nameFr": "robe bebe en velours manches longues unie laly",
+    "url": "https://www.petit-bateau.fr/bebe-fille/vetements-et-accessoires/robes/robe-bebe-en-velours-manches-longues-unie-laly/A0GHD03.html",
+    "priceTwd": 1260,
+    "sizes": [
+      "6M (67 cm)",
+      "12M (74 cm)",
+      "18M (81 cm)",
+      "24M (86 cm)",
+      "36M (95 cm)"
+    ],
+    "image": "images/A0GHD03.jpg"
+  },
+  {
+    "id": "A0GVD01-row31",
+    "sku": "A0GVD01",
+    "category": "boys",
+    "name": "棉質長袖素色棉花糖色兒童 Polo 衫",
+    "nameFr": "polo enfant en coton a manche longues uni marshmallow",
+    "url": "https://www.petit-bateau.fr/garcon/vetements-et-accessoires/chemises-et-polos/polo-enfant-en-coton-a-manche-longues-uni-marshmallow/A0GVD01.html",
+    "priceTwd": 1029,
+    "sizes": [
+      "3Y (95 cm)",
+      "4Y (104 cm)",
+      "5Y (110 cm)",
+      "6Y (116 cm)",
+      "8Y (128 cm)",
+      "10Y (140 cm)",
+      "12Y (152 cm)"
+    ],
+    "image": "images/A0GVD01.jpg"
+  },
+  {
+    "id": "A0DSJ01-row32",
+    "sku": "A0DSJ01",
+    "category": "boys",
+    "name": "兒童雙色無袖可兩面穿羽絨背心 燕尾服黃",
+    "nameFr": "doudoune enfant sans manche bicolore reversible smoking jaune",
+    "url": "https://www.petit-bateau.fr/garcon/vetements-et-accessoires/cires-et-vestes/doudoune-enfant-sans-manche-bicolore-reversible-smoking-jaune/A0DSJ01.html",
+    "priceTwd": 1470,
+    "sizes": [
+      "3Y (95 cm)"
+    ],
+    "image": "images/A0DSJ01.jpg"
+  },
+  {
+    "id": "A0GV801-row33",
+    "sku": "A0GV801",
+    "category": "boys",
+    "name": "Riviera 棉質條紋童裝襯衫，棉花糖色",
+    "nameFr": "chemise enfant en coton a rayures marshmallow riviera",
+    "url": "https://www.petit-bateau.fr/garcon/vetements-et-accessoires/tee-shirts-debardeurs-et-marinieres/chemise-enfant-en-coton-a-rayures-marshmallow-riviera/A0GV801.html",
+    "priceTwd": 1323,
+    "sizes": [
+      "3Y (95 cm)",
+      "4Y (104 cm)",
+      "5Y (110 cm)",
+      "6Y (116 cm)",
+      "8Y (128 cm)",
+      "10Y (140 cm)"
+    ],
+    "image": "images/A0GV801.jpg"
+  },
+  {
+    "id": "A0FBD01-row34",
+    "sku": "A0FBD01",
+    "category": "boys",
+    "name": "棉質短袖兒童 Polo 衫，棉花糖色",
+    "nameFr": "polo enfant a manches courtes en coton marshmallow",
+    "url": "https://www.petit-bateau.fr/garcon/vetements-et-accessoires/chemises-et-polos/polo-enfant-a-manches-courtes-en-coton-marshmallow/A0FBD01.html",
+    "priceTwd": 853,
+    "sizes": [
+      "3Y (95 cm)",
+      "4Y (104 cm)",
+      "5Y (110 cm)",
+      "8Y (128 cm)",
+      "10Y (140 cm)",
+      "12Y (152 cm)"
+    ],
+    "image": "images/A0FBD01.jpg"
+  },
+  {
+    "id": "A0FTN01-row35",
+    "sku": "A0FTN01",
+    "category": "boys",
+    "name": "橄欖石牛奶色棉質兒童棒球外套",
+    "nameFr": "veste teddy enfant en coton olivine milk",
+    "url": "https://www.petit-bateau.fr/garcon/vetements-et-accessoires/cires-et-vestes/veste-teddy-enfant-en-coton-olivine-milk/A0FTN01.html",
+    "priceTwd": 1911,
+    "sizes": [
+      "3Y (95 cm)",
+      "4Y (104 cm)",
+      "5Y (110 cm)",
+      "6Y (116 cm)",
+      "8Y (128 cm)",
+      "10Y (140 cm)"
+    ],
+    "image": "images/A0FTN01.jpg"
+  },
+  {
+    "id": "A0F5K01-row36",
+    "sku": "A0F5K01",
+    "category": "boys",
+    "name": "多色奶白色可收納式連帽兒童防風外套",
+    "nameFr": "coupe vent enfant avec capuche retractable milk multico",
+    "url": "https://www.petit-bateau.fr/garcon/vetements-et-accessoires/cires-et-vestes/coupe-vent-enfant-avec-capuche-retractable-milk-multico/A0F5K01.html",
+    "priceTwd": 2058,
+    "sizes": [
+      "3Y (95 cm)",
+      "4Y (104 cm)",
+      "5Y (110 cm)",
+      "6Y (116 cm)",
+      "8Y (128 cm)"
+    ],
+    "image": "images/A0F5K01.jpg"
+  },
+  {
+    "id": "A0GKP01-row37",
+    "sku": "A0GKP01",
+    "category": "boys",
+    "name": "兒童純色棉質色塊運動衫，牛奶色/多色",
+    "nameFr": "sweatshirt enfant en coton uni colorblock milk multico",
+    "url": "https://www.petit-bateau.fr/garcon/vetements-et-accessoires/pulls-et-sweatshirts/sweatshirt-enfant-en-coton-uni-colorblock-milk-multico/A0GKP01.html",
+    "priceTwd": 1680,
+    "sizes": [
+      "3Y (95 cm)",
+      "4Y (104 cm)",
+      "5Y (110 cm)",
+      "6Y (116 cm)",
+      "8Y (128 cm)",
+      "10Y (140 cm)",
+      "12Y (152 cm)"
+    ],
+    "image": "images/A0GKP01.jpg"
+  },
+  {
+    "id": "A0GOY01-row38",
+    "sku": "A0GOY01",
+    "category": "baby",
+    "name": "Tree 素色天鵝絨長褲寶寶吊帶褲",
+    "nameFr": "salopette bebe en velours jambes longues unie tree",
+    "url": "https://www.petit-bateau.fr/bebe-garcon/vetements-et-accessoires/ensembles-combinaisons-et-salopettes/salopette-bebe-en-velours-jambes-longues-unie-tree/A0GOY01.html",
+    "priceTwd": 1050,
+    "sizes": [
+      "6M (67 cm)",
+      "12M (74 cm)",
+      "18M (81 cm)",
+      "24M (86 cm)",
+      "36M (95 cm)"
+    ],
+    "image": "images/A0GOY01.jpg"
+  },
+  {
+    "id": "A0GGT01-row39",
+    "sku": "A0GGT01",
+    "category": "girls",
+    "name": "兒童天鵝絨長袖印花蝴蝶結洋裝辣椒牛奶色",
+    "nameFr": "robe enfant en velours manches longue imprimee noeuds chili milk",
+    "url": "https://www.petit-bateau.fr/fille/vetements-et-accessoires/robes-et-jupes/robe-enfant-en-velours-manches-longue-imprimee-noeuds-chili-milk/A0GGT01.html",
+    "priceTwd": 1680,
+    "sizes": [
+      "3Y (95 cm)",
+      "4Y (104 cm)",
+      "5Y (110 cm)",
+      "6Y (116 cm)",
+      "8Y (128 cm)",
+      "10Y (140 cm)",
+      "12Y (152 cm)"
+    ],
+    "image": "images/A0GGT01.jpg"
+  },
+  {
+    "id": "A0GYG05-row40",
+    "sku": "A0GYG05",
+    "category": "girls",
+    "name": "New Cheek 童裝素色長袖圓領 T 恤",
+    "nameFr": "tee shirt a col enfant manches longues uni new cheek",
+    "url": "https://www.petit-bateau.fr/fille/vetements-et-accessoires/tee-shirts-debardeurs-marinieres-et-blouses/tee-shirt-a-col-enfant-manches-longues-uni-new-cheek/A0GYG05.html",
+    "priceTwd": 567,
+    "sizes": [
+      "3Y (95 cm)",
+      "4Y (104 cm)",
+      "5Y (110 cm)",
+      "6Y (116 cm)",
+      "8Y (128 cm)",
+      "10Y (140 cm)",
+      "12Y (152 cm)"
+    ],
+    "image": "images/A0GYG05.jpg"
+  },
+  {
+    "id": "A0GUT01-row41",
+    "sku": "A0GUT01",
+    "category": "girls",
+    "name": "兒童棉質開襟羊毛衫，花朵圖案，牛奶色與多色",
+    "nameFr": "cardigan enfant en coton a fleurs milk multico",
+    "url": "https://www.petit-bateau.fr/fille/vetements-et-accessoires/sweatshirts-pull-et-cardigans/cardigan-enfant-en-coton-a-fleurs-milk-multico/A0GUT01.html",
+    "priceTwd": 819,
+    "sizes": [
+      "3Y (95 cm)",
+      "4Y (104 cm)",
+      "5Y (110 cm)",
+      "6Y (116 cm)",
+      "8Y (128 cm)",
+      "10Y (140 cm)",
+      "12Y (152 cm)"
+    ],
+    "image": "images/A0GUT01.jpg"
+  },
+  {
+    "id": "A0GS201-row42",
+    "sku": "A0GS201",
+    "category": "girls",
+    "name": "兒童長袖花朵圖案圓領 T 恤，牛奶色/多色",
+    "nameFr": "tee shirt a col enfant manches longues a fleurs milk multico",
+    "url": "https://www.petit-bateau.fr/fille/vetements-et-accessoires/tee-shirts-debardeurs-marinieres-et-blouses/tee-shirt-a-col-enfant-manches-longues-a-fleurs-milk-multico/A0GS201.html",
+    "priceTwd": 735,
+    "sizes": [
+      "3Y (95 cm)",
+      "4Y (104 cm)",
+      "5Y (110 cm)",
+      "6Y (116 cm)",
+      "12Y (152 cm)"
+    ],
+    "image": "images/A0GS201.jpg"
+  },
+  {
+    "id": "A0GGK03-row43",
+    "sku": "A0GGK03",
+    "category": "girls",
+    "name": "Montelimar 兒童羊毛與棉質混紡蝴蝶結圖案毛衣",
+    "nameFr": "pull enfant en laine et coton motif noeud smoking montelimar",
+    "url": "https://www.petit-bateau.fr/fille/vetements-et-accessoires/sweatshirts-pull-et-cardigans/pull-enfant-en-laine-et-coton-motif-noeud-smoking-montelimar/A0GGK03.html",
+    "priceTwd": 1680,
+    "sizes": [
+      "3Y (95 cm)",
+      "4Y (104 cm)",
+      "5Y (110 cm)",
+      "6Y (116 cm)",
+      "8Y (128 cm)",
+      "10Y (140 cm)",
+      "12Y (152 cm)"
+    ],
+    "image": "images/A0GGK03.jpg"
+  },
+  {
+    "id": "A0GBT01-row44",
+    "sku": "A0GBT01",
+    "category": "girls",
+    "name": "素色棉質針織兒童短百褶裙",
+    "nameFr": "jupe plissee courte enfant en maille de coton unie smoking",
+    "url": "https://www.petit-bateau.fr/fille/vetements-et-accessoires/robes-et-jupes/jupe-plissee-courte-enfant-en-maille-de-coton-unie-smoking/A0GBT01.html",
+    "priceTwd": 1050,
+    "sizes": [
+      "3Y (95 cm)",
+      "4Y (104 cm)",
+      "5Y (110 cm)",
+      "6Y (116 cm)",
+      "8Y (128 cm)",
+      "10Y (140 cm)",
+      "12Y (152 cm)"
+    ],
+    "image": "images/A0GBT01.jpg"
+  },
+  {
+    "id": "A0GYF01-row45",
+    "sku": "A0GYF01",
+    "category": "girls",
+    "name": "棉質短袖素色童裝罩衫，棉花糖色",
+    "nameFr": "blouse enfant  en coton manches courtes unie marshmallow",
+    "url": "https://www.petit-bateau.fr/fille/vetements-et-accessoires/tee-shirts-debardeurs-marinieres-et-blouses/blouse-enfant--en-coton-manches-courtes-unie-marshmallow/A0GYF01.html",
+    "priceTwd": 1050,
+    "sizes": [
+      "3Y (95 cm)",
+      "4Y (104 cm)",
+      "5Y (110 cm)",
+      "6Y (116 cm)",
+      "8Y (128 cm)",
+      "10Y (140 cm)",
+      "12Y (152 cm)"
+    ],
+    "image": "images/A0GYF01.jpg"
+  },
+  {
+    "id": "A0GY901-row46",
+    "sku": "A0GY901",
+    "category": "girls",
+    "name": "Charmi 棉質短袖條紋童裝洋裝，棉花糖色",
+    "nameFr": "robe enfant en coton manches courtes a rayures charmi marshmallow",
+    "url": "https://www.petit-bateau.fr/fille/vetements-et-accessoires/robes-et-jupes/robe-enfant-en-coton-manches-courtes-a-rayures-charmi-marshmallow/A0GY901.html",
+    "priceTwd": 735,
+    "sizes": [
+      "3Y (95 cm)",
+      "4Y (104 cm)",
+      "5Y (110 cm)",
+      "6Y (116 cm)",
+      "10Y (140 cm)"
+    ],
+    "image": "images/A0GY901.jpg"
+  },
+  {
+    "id": "A0F4C01-row47",
+    "sku": "A0F4C01",
+    "category": "girls",
+    "name": "Flamand Marshmallow 條紋棉質無袖童裝洋裝",
+    "nameFr": "robe sans manches enfant en coton a rayures flamand marshmallow",
+    "url": "https://www.petit-bateau.fr/fille/vetements-et-accessoires/robes-et-jupes/robe-sans-manches-enfant-en-coton-a-rayures-flamand-marshmallow/A0F4C01.html",
+    "priceTwd": 1365,
+    "sizes": [
+      "3Y (95 cm)",
+      "4Y (104 cm)",
+      "5Y (110 cm)",
+      "6Y (116 cm)",
+      "8Y (128 cm)",
+      "10Y (140 cm)",
+      "12Y (152 cm)"
+    ],
+    "image": "images/A0F4C01.jpg"
+  },
+  {
+    "id": "A0FBH01-row48",
+    "sku": "A0FBH01",
+    "category": "girls",
+    "name": "兒童短袖棉質 T 恤，奶白色",
+    "nameFr": "tee shirt enfant manches courtes en coton milk",
+    "url": "https://www.petit-bateau.fr/fille/vetements-et-accessoires/tee-shirts-debardeurs-marinieres-et-blouses/tee-shirt-enfant-manches-courtes-en-coton-milk/A0FBH01.html",
+    "priceTwd": 462,
+    "sizes": [
+      "3Y (95 cm)",
+      "4Y (104 cm)",
+      "5Y (110 cm)",
+      "6Y (116 cm)",
+      "8Y (128 cm)",
+      "10Y (140 cm)",
+      "12Y (152 cm)"
+    ],
+    "image": "images/A0FBH01.jpg"
+  },
+  {
+    "id": "A0EZM01-row49",
+    "sku": "A0EZM01",
+    "category": "girls",
+    "name": "兒童純色淺藍色短袖棉質罩衫",
+    "nameFr": "blouse enfant en coton manches courtes unie bleu clair",
+    "url": "https://www.petit-bateau.fr/fille/vetements-et-accessoires/tee-shirts-debardeurs-marinieres-et-blouses/blouse-enfant-en-coton-manches-courtes-unie-bleu-clair/A0EZM01.html",
+    "priceTwd": 945,
+    "sizes": [
+      "3Y (95 cm)",
+      "4Y (104 cm)",
+      "5Y (110 cm)",
+      "6Y (116 cm)",
+      "8Y (128 cm)",
+      "10Y (140 cm)",
+      "12Y (152 cm)"
+    ],
+    "image": "images/A0EZM01.jpg"
+  },
+  {
+    "id": "A0F8O02-row50",
+    "sku": "A0F8O02",
+    "category": "girls",
+    "name": "Marquise 素色棉質兒童針織外套",
+    "nameFr": "cardigan enfant en coton uni marquise",
+    "url": "https://www.petit-bateau.fr/fille/vetements-et-accessoires/sweatshirts-pull-et-cardigans/cardigan-enfant-en-coton-uni-marquise/A0F8O02.html",
+    "priceTwd": 1155,
+    "sizes": [
+      "3Y (95 cm)",
+      "4Y (104 cm)",
+      "5Y (110 cm)",
+      "6Y (116 cm)",
+      "8Y (128 cm)",
+      "10Y (140 cm)",
+      "12Y (152 cm)"
+    ],
+    "image": "images/A0F8O02.jpg"
+  },
+  {
+    "id": "A0GMI01-row51",
+    "sku": "A0GMI01",
+    "category": "girls",
+    "name": "Milk Chili 印花蝴蝶結短袖薄紗童裝洋裝",
+    "nameFr": "robe enfant en tulle manches courtes imprimee noeuds milk chili",
+    "url": "https://www.petit-bateau.fr/fille/vetements-et-accessoires/robes-et-jupes/robe-enfant-en-tulle-manches-courtes-imprimee-noeuds-milk-chili/A0GMI01.html",
+    "priceTwd": 1680,
+    "sizes": [
+      "3Y (95 cm)",
+      "4Y (104 cm)",
+      "5Y (110 cm)",
+      "6Y (116 cm)",
+      "8Y (128 cm)",
+      "10Y (140 cm)",
+      "12Y (152 cm)"
+    ],
+    "image": "images/A0GMI01.jpg"
   }
 ]
