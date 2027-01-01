@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Petit Bateau 法國代購精選</title>
+  <style>
+    :root { --bg: #FAF9F6; --navy: #1D3557; --red: #E63946; --card: #FFFFFF; --border: #E5E7EB; --muted: #6B7280; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", sans-serif; background: var(--bg); color: var(--navy); padding-bottom: 96px; }
+    header { background: #fff; border-bottom: 1px solid var(--border); padding: 16px 20px; position: sticky; top: 0; z-index: 10; }
+    .brand h1 { margin: 0; font-size: 18px; }
+    .brand p { margin: 2px 0 0; font-size: 12px; color: var(--muted); }
+    .tabs { max-width: 1100px; margin: 18px auto 0; padding: 0 16px; display: flex; gap: 8px; flex-wrap: wrap; }
+    .tab-btn { border: 1px solid var(--border); background: #fff; color: var(--navy); padding: 8px 16px; border-radius: 999px; font-size: 14px; font-weight: 600; cursor: pointer; }
+    .tab-btn.active { background: var(--navy); color: #fff; border-color: var(--navy); }
+    .section-block { max-width: 1100px; margin: 20px auto 0; padding: 0 16px; }
+    .section-title { margin: 0 0 14px; font-size: 17px; font-weight: 800; border-left: 4px solid var(--navy); padding-left: 10px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 20px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+    .card img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; background: #F3F4F6; }
+    .card-body { padding: 16px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+    .sku { font-size: 12px; color: var(--muted); }
+    .title { font-size: 16px; font-weight: 700; margin: 0; }
+    .subtitle { font-size: 12px; color: var(--muted); margin-top: -6px; }
+    .price { font-size: 20px; font-weight: 800; color: var(--red); }
+    .sizes { display: flex; flex-wrap: wrap; gap: 6px; }
+    .size-btn { border: 1px solid var(--border); background: #fff; color: var(--navy); padding: 6px 10px; border-radius: 8px; font-size: 12px; cursor: pointer; }
+    .size-btn.active { background: var(--navy); color: #fff; border-color: var(--navy); }
+    .add-btn { margin-top: auto; background: var(--navy); color: #fff; border: none; padding: 12px; border-radius: 10px; font-size: 14px; font-weight: 600; cursor: pointer; }
+    .cart-bar { position: fixed; bottom: 16px; right: 16px; background: var(--navy); color: #fff; border: none; padding: 12px 18px; border-radius: 999px; box-shadow: 0 8px 20px rgba(0,0,0,0.2); cursor: pointer; font-size: 14px; font-weight: 600; z-index: 20; }
+    .drawer-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.45); display: none; justify-content: flex-end; z-index: 40; }
+    .drawer-backdrop.open { display: flex; }
+    .drawer { width: min(420px, 100%); height: 100%; background: #fff; display: flex; flex-direction: column; padding: 20px; box-shadow: -8px 0 24px rgba(0,0,0,0.15); }
+    .drawer-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); padding-bottom: 12px; }
+    .drawer-header h2 { margin: 0; font-size: 18px; }
+    .close-btn { border: none; background: #F3F4F6; color: var(--navy); width: 34px; height: 34px; border-radius: 999px; font-size: 18px; cursor: pointer; }
+    .cart-items { flex: 1; overflow-y: auto; padding: 12px 0; display: flex; flex-direction: column; gap: 10px; }
+    .cart-empty { color: var(--muted); text-align: center; margin-top: 40px; font-size: 14px; }
+    .cart-item { border: 1px solid var(--border); border-radius: 12px; padding: 12px; display: flex; justify-content: space-between; gap: 10px; align-items: center; }
+    .cart-item-title { font-size: 14px; font-weight: 700; }
+    .cart-item-meta { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .cart-item-price { font-size: 14px; font-weight: 700; color: var(--red); margin-top: 4px; }
+    .cart-actions { display: flex; align-items: center; gap: 6px; }
+    .qty-btn { width: 26px; height: 26px; border: 1px solid var(--border); background: #fff; border-radius: 6px; cursor: pointer; font-weight: 700; }
+    .remove-btn { border: none; background: #FEE2E2; color: #B91C1C; padding: 6px 10px; border-radius: 8px; font-size: 12px; font-weight: 600; cursor: pointer; }
+    .drawer-footer { border-top: 1px solid var(--border); padding-top: 14px; display: flex; flex-direction: column; gap: 10px; }
+    .total-row { display: flex; justify-content: space-between; font-size: 16px; font-weight: 800; }
+    .footer-btns { display: flex; gap: 8px; }
+    .clear-btn { border: 1px solid var(--border); background: #fff; color: var(--muted); padding: 12px; border-radius: 10px; font-size: 14px; cursor: pointer; }
+    .copy-btn { flex: 1; border: none; background: var(--navy); color: #fff; padding: 12px; border-radius: 10px; font-size: 14px; font-weight: 700; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>Petit Bateau 法國代購精選</h1>
+      <p>可依男童／女童／嬰兒分類瀏覽，點擊尺寸加入代購清單並可修改或移除</p>
+    </div>
+  </header>
+  <nav class="tabs" id="tabs">
+    <button class="tab-btn active" data-cat="all" onclick="setCategory('all')">全部商品</button>
+    <button class="tab-btn" data-cat="girls" onclick="setCategory('girls')">女童 (Girls)</button>
+    <button class="tab-btn" data-cat="boys" onclick="setCategory('boys')">男童 (Boys)</button>
+    <button class="tab-btn" data-cat="baby" onclick="setCategory('baby')">嬰兒 (Baby)</button>
+    <button class="tab-btn" data-cat="unisex" onclick="setCategory('unisex')">中性款</button>
+  </nav>
+  <main id="catalog"></main>
+  <button class="cart-bar" id="openCartBtn" onclick="openDrawer()">代購清單 (0) · NT$ 0</button>
+  <div class="drawer-backdrop" id="drawerBackdrop" onclick="handleBackdropClick(event)">
+    <aside class="drawer" aria-label="代購清單">
+      <div class="drawer-header"><h2>代購清單</h2><button class="close-btn" onclick="closeDrawer()" aria-label="關閉">×</button></div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="drawer-footer">
+        <div class="total-row"><span>總計</span><span id="drawerTotal">NT$ 0</span></div>
+        <div class="footer-btns">
+          <button class="clear-btn" onclick="clearCart()">清空</button>
+          <button class="copy-btn" onclick="copyOrderText()">一鍵複製訂購文字</button>
+        </div>
+      </div>
+    </aside>
+  </div>
+  <script type="application/json" id="products-data">[{"id": "A0GYH02-row2", "sku": "A0GYH02", "category": "girls", "name": "兒童長袖素色領口 T 恤，薰衣草紫", "nameFr": "tee shirt a col enfant manches longues uni lavander", "url": "https://www.petit-bateau.fr/fille/vetements-et-accessoires/tee-shirts-debardeurs-marinieres-et-blouses/tee-shirt-a-col-enfant-manches-longues-uni-lavander/A0GYH02.html", "priceTwd": 567, "sizes": ["3Y (95 cm)", "4Y (104 cm)", "5Y (110 cm)", "6Y (116 cm)", "8Y (128 cm)", "10Y (140 cm)", "12Y (152 cm)"], "image": "images/A0GYH02.jpg"}, {"id": "A0GJS01-row3", "sku": "A0GJS01", "category": "girls", "name": "兒童純色天鵝絨吊帶洋裝，薰衣草紫", "nameFr": "robe salopette enfant en velours uni lavander", "url": "https://www.petit-bateau.fr/fille/vetements-et-accessoires/robes-et-jupes/robe-salopette-enfant-en-velours-uni-lavander/A0GJS01.html", "priceTwd": 1050, "sizes": ["3Y (95 cm)", "4Y (104 cm)", "5Y (110 cm)", "6Y (116 cm)", "8Y (128 cm)", "10Y (140 cm)", "12Y (152 cm)"], "image": "images/A0GJS01.jpg"}, {"id": "A0GGE01-row4", "sku": "A0GGE01", "category": "girls", "name": "棉質素色長袖娃娃領兒童罩衫，棉花糖色", "nameFr": "blouse enfant en coton a col manches longues unie marshmallow", "url": "https://www.petit-bateau.fr/fille/vetements-et-accessoires/tee-shirts-debardeurs-marinieres-et-blouses/blouse-enfant-en-coton-a-col-manches-longues-unie-marshmallow/A0GGE01.html", "priceTwd": 1147, "sizes": ["3Y (95 cm)", "4Y (104 cm)", "5Y (110 cm)", "6Y (116 cm)", "8Y (128 cm)", "10Y (140 cm)", "12Y (152 cm)"], "image": "images/A0GGE01.jpg"}, {"id": "A0GBF01-row5", "sku": "A0GBF01", "category": "girls", "name": "素色原色丹寧長袖童裝洋裝", "nameFr": "robe enfant en denim manches longue unie denim brut", "url": "https://www.petit-bateau.fr/fille/vetements-et-accessoires/robes-et-jupes/robe-enfant-en-denim-manches-longue-unie-denim-brut/A0GBF01.html", "priceTwd": 1365, "sizes": ["3Y (95 cm)", "4Y (104 cm)", "5Y (110 cm)", "6Y (116 cm)", "8Y (128 cm)", "10Y (140 cm)", "12Y (152 cm)"], "image": "images/A0GBF01.jpg"}, {"id": "A0H0U00-row6", "sku": "A0H0U00", "category": "baby", "name": "棉質嬰兒禮盒套裝：T 恤和吊帶褲", "nameFr": "ensemble cadeau bebe en coton : tee shirt et salopette", "url": "https://www.petit-bateau.fr/bebe-garcon/vetements-et-accessoires/ensembles-combinaisons-et-salopettes/ensemble-cadeau-bebe-en-coton-%3A-tee-shirt-et-salopette-variante-1/A0H0U00.html", "priceTwd": 1365, "sizes": ["6M (67 cm)", "12M (74 cm)", "18M (81 cm)", "24M (86 cm)"], "image": "images/A0H0U00.jpg"}, {"id": "A0GWR01-row7", "sku": "A0GWR01", "category": "baby", "name": "厚棉質星星圖案嬰兒吊帶褲", "nameFr": "salopette bebe en coton epais a motifs etoiles soir", "url": "https://www.petit-bateau.fr/bebe-garcon/vetements-et-accessoires/ensembles-combinaisons-et-salopettes/salopette-bebe-en-coton-epais-a-motifs-etoiles-soir/A0GWR01.html", "priceTwd": 945, "sizes": ["3M (60 cm)", "6M (67 cm)", "12M (74 cm)", "18M (81 cm)", "24M (86 cm)", "36M (95 cm)"], "image": "images/A0GWR01_1.jpg"}, {"id": "A0GWR01-row8", "sku": "A0GWR01", "category": "baby", "name": "厚棉質星星圖案嬰兒吊帶褲", "nameFr": "salopette bebe en coton epais a motifs etoiles soir", "url": "https://www.petit-bateau.fr/bebe-garcon/vetements-et-accessoires/ensembles-combinaisons-et-salopettes/salopette-bebe-en-coton-epais-a-motifs-etoiles-soir/A0GWR01.html", "priceTwd": 945, "sizes": ["3M (60 cm)", "6M (67 cm)", "12M (74 cm)", "18M (81 cm)", "24M (86 cm)", "36M (95 cm)"], "image": "images/A0GWR01_2.jpg"}, {"id": "A0GKH01-row9", "sku": "A0GKH01", "category": "baby", "name": "純色羊毛與棉質針織嬰兒開襟外套，搭配 New Cheek 領", "nameFr": "cardigan bebe en tricot laine et coton uni a col new cheek", "url": "https://www.petit-bateau.fr/bebe-fille/vetements-et-accessoires/cardigans-sweatshirts-et-pulls/cardigan-bebe-en-tricot-laine-et-coton-uni-a-col-new-cheek/A0GKH01.html", "priceTwd": 1155, "sizes": ["3M (60 cm)", "6M (67 cm)", "12M (74 cm)", "18M (81 cm)", "24M (86 cm)", "36M (95 cm)"], "image": "images/A0GKH01.jpg"}, {"id": "A0H1401-row10", "sku": "A0H1401", "category": "baby", "name": "Montelimar Chine 系列純色長袖棉質嬰兒 T 恤", "nameFr": "tee shirt bebe en coton manches longues uni a motif montelimar chine", "url": "https://www.petit-bateau.fr/bebe-garcon/vetements-et-accessoires/tee-shirts-chemises-et-marinieres/tee-shirt-bebe-en-coton-manches-longues-uni-a-motif-montelimar-chine/A0H1401.html", "priceTwd": 609, "sizes": ["3M (60 cm)", "6M (67 cm)", "12M (74 cm)", "18M (81 cm)", "24M (86 cm)", "36M (95 cm)"], "image": "images/A0H1401.jpg"}, {"id": "A0GI901-row11", "sku": "A0GI901", "category": "baby", "name": "拿鐵色素色天鵝絨長版嬰兒連身裝", "nameFr": "combinaison longue bebe en velours uni latte", "url": "https://www.petit-bateau.fr/bebe-garcon/vetements-et-accessoires/ensembles-combinaisons-et-salopettes/combinaison-longue-bebe-en-velours-uni-latte/A0GI901.html", "priceTwd": 1050, "sizes": ["6M (67 cm)", "12M (74 cm)", "18M (81 cm)", "24M (86 cm)", "36M (95 cm)"], "image": "images/A0GI901.jpg"}, {"id": "A0GV701-row12", "sku": "A0GV701", "category": "baby", "name": "拿鐵色雪巴材質嬰兒連帽外套", "nameFr": "manteau a capuche bebe en sherpa latte", "url": "https://www.petit-bateau.fr/bebe-garcon/vetements-et-accessoires/manteaux-combipilotes-et-doudounes/manteau-a-capuche-bebe-en-sherpa-latte/A0GV701.html", "priceTwd": 2058, "sizes": ["3M (60 cm)", "6M (67 cm)", "12M (74 cm)", "18M (81 cm)", "24M (86 cm)"], "image": "images/A0GV701.jpg"}, {"id": "A0GE301-row13", "sku": "A0GE301", "category": "baby", "name": "薰衣草色素色燈芯絨無袖嬰兒洋裝", "nameFr": "robe bebe sans manches en velours cotele uni lavander", "url": "https://www.petit-bateau.fr/bebe-fille/vetements-et-accessoires/robes/robe-bebe-sans-manches-en-velours-cotele-uni-lavander/A0GE301.html", "priceTwd": 945, "sizes": ["6M (67 cm)", "12M (74 cm)", "18M (81 cm)", "24M (86 cm)", "36M (95 cm)"], "image": "images/A0GE301.jpg"}, {"id": "A0GE701-row14", "sku": "A0GE701", "category": "baby", "name": "純色棉質嬰兒運動衫，搭配水手領和 Milk 刺繡", "nameFr": "sweatshirt bebe en coton uni avec son col marin et sa broderie milk", "url": "https://www.petit-bateau.fr/bebe-fille/vetements-et-accessoires/cardigans-sweatshirts-et-pulls/sweatshirt-bebe-en-coton-uni-avec-son-col-marin-et-sa-broderie-milk/A0GE701.html", "priceTwd": 945, "sizes": ["6M (67 cm)", "12M (74 cm)", "18M (81 cm)", "24M (86 cm)", "36M (95 cm)"], "image": "images/A0GE701.jpg"}, {"id": "A0GB004-row15", "sku": "A0GB004", "category": "boys", "name": "兒童羊毛與棉質混紡針織外套，多色辣椒圖案", "nameFr": "cardigan enfant en laine et coton a motifs chili multico", "url": "https://www.petit-bateau.fr/garcon/vetements-et-accessoires/pulls-et-sweatshirts/cardigan-enfant-en-laine-et-coton-a-motifs-chili-multico/A0GB004.html", "priceTwd": 1680, "sizes": ["3Y (95 cm)", "4Y (104 cm)", "5Y (110 cm)", "6Y (116 cm)", "8Y (128 cm)", "10Y (140 cm)", "12Y (152 cm)"], "image": "images/A0GB004.jpg"}, {"id": "A0GPA01-row16", "sku": "A0GPA01", "category": "baby", "name": "印有薰衣草色與多色愛心圖案的長褲寶寶斜紋布連身褲", "nameFr": "salopette bebe en serge jambes longues imprimee coeurs lavander multico", "url": "https://www.petit-bateau.fr/bebe-fille/vetements-et-accessoires/ensembles-combinaisons-et-salopettes/salopette-bebe-en-serge-jambes-longues-imprimee-coeurs-lavander-multico/A0GPA01.html", "priceTwd": 1050, "sizes": ["6M (67 cm)", "12M (74 cm)", "18M (81 cm)"], "image": "images/A0GPA01.jpg"}, {"id": "A0GGU05-row17", "sku": "A0GGU05", "category": "baby", "name": "素色棉質嬰兒運動衫，飾有燕尾服徽章", "nameFr": "sweatshirt bebe en coton uni et son badge smoking", "url": "https://www.petit-bateau.fr/bebe-garcon/vetements-et-accessoires/sweatshirts/sweatshirt-bebe-en-coton-uni-et-son-badge-smoking/A0GGU05.html", "priceTwd": 819, "sizes": ["6M (67 cm)", "12M (74 cm)", "18M (81 cm)", "24M (86 cm)", "36M (95 cm)"], "image": "images/A0GGU05.jpg"}, {"id": "A0GV204-row18", "sku": "A0GV204", "category": "baby", "name": "常青色素色天鵝絨寶寶長褲", "nameFr": "pantalon bebe en velours uni evergreen", "url": "https://www.petit-bateau.fr/bebe-garcon/vetements-et-accessoires/pantalons-et-shorts/pantalon-bebe-en-velours-uni-evergreen/A0GV204.html", "priceTwd": 819, "sizes": ["6M (67 cm)", "12M (74 cm)", "18M (81 cm)", "24M (86 cm)"], "image": "images/A0GV204_1.jpg"}, {"id": "A0GI401-row19", "sku": "A0GI401", "category": "baby", "name": "松露色純色天鵝絨長版嬰兒連身衣", "nameFr": "combinaison longue bebe en velours uni truffe", "url": "https://www.petit-bateau.fr/bebe-garcon/vetements-et-accessoires/ensembles-combinaisons-et-salopettes/combinaison-longue-bebe-en-velours-uni-truffe/A0GI401.html", "priceTwd": 1050, "sizes": ["6M (67 cm)", "12M (74 cm)", "18M (81 cm)", "24M (86 cm)", "36M (95 cm)"], "image": "images/A0GI401.jpg"}, {"id": "A0H1802-row20", "sku": "A0H1802", "category": "baby", "name": "長袖純色超海洋藍圖案棉質嬰兒 T 恤", "nameFr": "tee shirt bebe en coton manches longues uni a motif ultramarine", "url": "https://www.petit-bateau.fr/bebe-garcon/vetements-et-accessoires/tee-shirts-chemises-et-marinieres/tee-shirt-bebe-en-coton-manches-longues-uni-a-motif-ultramarine/A0H1802.html", "priceTwd": 462, "sizes": ["6M (67 cm)", "12M (74 cm)", "18M (81 cm)", "24M (86 cm)"], "image": "images/A0H1802.jpg"}, {"id": "A0GLQ01-row21", "sku": "A0GLQ01", "category": "baby", "name": "柳綠與深藍條紋羊毛與棉質針織嬰兒開襟衫", "nameFr": "cardigan bebe en tricot laine et coton raye ultramarine willow", "url": "https://www.petit-bateau.fr/bebe-garcon/vetements-et-accessoires/cardigans-et-pulls/cardigan-bebe-en-tricot-laine-et-coton-raye-ultramarine-willow/A0GLQ01.html", "priceTwd": 1365, "sizes": ["3M (60 cm)", "6M (67 cm)", "12M (74 cm)", "18M (81 cm)", "24M (86 cm)"], "image": "images/A0GLQ01.jpg"}, {"id": "A0GH701-row22", "sku": "A0GH701", "category": "baby", "name": "棉質長袖寶寶洋裝，格紋，常青色，棉花糖色", "nameFr": "robe bebe en coton manches longues vichy evergreen marshmallow", "url": "https://www.petit-bateau.fr/bebe-fille/vetements-et-accessoires/robes/robe-bebe-en-coton-manches-longues-vichy-evergreen-marshmallow/A0GH701.html", "priceTwd": 1260, "sizes": ["6M (67 cm)", "12M (74 cm)", "18M (81 cm)", "24M (86 cm)", "36M (95 cm)"], "image": "images/A0GH701.jpg"}, {"id": "A0GB701-row23", "sku": "A0GB701", "category": "boys", "name": "兒童 5 口袋牛仔褲，Sander 牛仔布", "nameFr": "pantalon 5 poches enfant en denim sander", "url": "https://www.petit-bateau.fr/garcon/vetements-et-accessoires/pantalons-et-shorts/pantalon-5-poches-enfant-en-denim-sander/A0GB701.html", "priceTwd": 945, "sizes": ["3Y (95 cm)", "4Y (104 cm)", "5Y (110 cm)", "6Y (116 cm)", "8Y (128 cm)", "10Y (140 cm)", "12Y (152 cm)"], "image": "images/A0GB701.jpg"}, {"id": "A0GQV01-row24", "sku": "A0GQV01", "category": "boys", "name": "兒童棉質運動衫，多色群青色動物印花", "nameFr": "sweatshirt enfant en coton imprime animalier ultramarine multico", "url": "https://www.petit-bateau.fr/garcon/vetements-et-accessoires/pulls-et-sweatshirts/sweatshirt-enfant-en-coton-imprime-animalier-ultramarine-multico/A0GQV01.html", "priceTwd": 1470, "sizes": ["3Y (95 cm)", "4Y (104 cm)", "5Y (110 cm)", "6Y (116 cm)", "8Y (128 cm)", "10Y (140 cm)", "12Y (152 cm)"], "image": "images/A0GQV01.jpg"}, {"id": "A0GG201-row25", "sku": "A0GG201", "category": "boys", "name": "兒童純色棉質針織外套，棉花糖色，多色", "nameFr": "cardigan enfant en coton uni marshmallow multico", "url": "https://www.petit-bateau.fr/garcon/vetements-et-accessoires/pulls-et-sweatshirts/cardigan-enfant-en-coton-uni-marshmallow-multico/A0GG201.html", "priceTwd": 1050, "sizes": ["3Y (95 cm)", "5Y (110 cm)", "6Y (116 cm)", "8Y (128 cm)", "10Y (140 cm)", "12Y (152 cm)"], "image": "images/A0GG201.jpg"}, {"id": "A0FJN02-row26", "sku": "A0FJN02", "category": "boys", "name": "兒童多色噴塗印花泳褲", "nameFr": "short de bain enfant imprime spray multico", "url": "https://www.petit-bateau.fr/garcon/vetements-et-accessoires/maillots-de-bain-et-tee-shirts-anti-uv/short-de-bain-enfant-imprime-spray-multico/A0FJN02.html", "priceTwd": 819, "sizes": ["3Y (95 cm)", "4Y (104 cm)", "6Y (116 cm)", "8Y (128 cm)", "10Y (140 cm)"], "image": "images/A0FJN02.jpg"}, {"id": "A0F5I01-row27", "sku": "A0F5I01", "category": "boys", "name": "Marshmallow 條紋長袖棉質童裝襯衫", "nameFr": "chemise enfant en coton a manches longues a rayures flo marshmallow", "url": "https://www.petit-bateau.fr/garcon/vetements-et-accessoires/tee-shirts-debardeurs-et-marinieres/chemise-enfant-en-coton-a-manches-longues-a-rayures-flo-marshmallow/A0F5I01.html", "priceTwd": 945, "sizes": ["3Y (95 cm)", "6Y (116 cm)", "8Y (128 cm)"], "image": "images/A0F5I01.jpg"}, {"id": "A0F0804-row28", "sku": "A0F0804", "category": "boys", "name": "兒童素色夾克 苔綠色", "nameFr": "blouson enfant uni moss", "url": "https://www.petit-bateau.fr/garcon/vetements-et-accessoires/cires-et-vestes/blouson-enfant-uni-moss/A0F0804.html", "priceTwd": 1680, "sizes": ["3Y (95 cm)", "4Y (104 cm)", "5Y (110 cm)"], "image": "images/A0F0804.jpg"}]</script>
+  <script>
+    let PRODUCTS = [];
+    try {
+      PRODUCTS = JSON.parse(document.getElementById("products-data")?.textContent || "[]");
+    } catch (err) {
+      console.error("Failed to parse products-data JSON:", err);
+      PRODUCTS = [];
+    }
+    const CATEGORY_LABELS = { girls: "女童 (Girls)", boys: "男童 (Boys)", baby: "嬰兒 (Baby)", unisex: "中性款" };
+    let activeCategory = "all";
+    const selectedSize = {};
+    const cart = [];
+    function escapeAttr(val) {
+      return String(val ?? "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/'/g, "&#39;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    }
+    function setCategory(cat) {
+      activeCategory = cat;
+      document.querySelectorAll(".tab-btn").forEach(btn => btn.classList.toggle("active", btn.dataset.cat === cat));
+      render();
+    }
+    function cardHtml(p) {
+      const idx = PRODUCTS.findIndex(item => item.id === p.id);
+      const sizes = Array.isArray(p.sizes) && p.sizes.length ? p.sizes : ["單一尺寸"];
+      const currentSize = selectedSize[p.id] || sizes[0];
+      return `
+        <div class="card">
+          <img src="${escapeAttr(p.image)}" alt="${escapeAttr(p.name)}" onerror="this.style.opacity=0.35" />
+          <div class="card-body">
+            <div class="sku">貨號：${escapeAttr(p.sku)} · ${CATEGORY_LABELS[p.category] || "中性款"}</div>
+            <h2 class="title">${escapeAttr(p.name)}</h2>
+            ${p.nameFr ? `<div class="subtitle">${escapeAttr(p.nameFr)}</div>` : ""}
+            <div class="price">NT$ ${Number(p.priceTwd || 0).toLocaleString()}</div>
+            <div class="sizes">${sizes.map(s => `<button class="size-btn ${s === currentSize ? 'active' : ''}" data-id="${escapeAttr(p.id)}" data-size="${escapeAttr(s)}" onclick="selectSize(this.dataset.id, this.dataset.size)">${escapeAttr(s)}</button>`).join("")}</div>
+            <button class="add-btn" onclick="addToCart(${idx})">+ 加入代購清單</button>
+          </div>
+        </div>`;
+    }
+    function render() {
+      const container = document.getElementById("catalog");
+      if (activeCategory !== "all") {
+        const list = PRODUCTS.filter(p => (p.category || "unisex") === activeCategory);
+        container.innerHTML = `<section class="section-block"><h2 class="section-title">${CATEGORY_LABELS[activeCategory] || activeCategory} (${list.length})</h2><div class="grid">${list.length ? list.map(cardHtml).join("") : "<p>此分類目前尚無商品。</p>"}</div></section>`;
+        return;
+      }
+      const sections = ["girls", "boys", "baby", "unisex"].map(cat => {
+        const list = PRODUCTS.filter(p => (p.category || "unisex") === cat);
+        if (!list.length) return "";
+        return `<section class="section-block"><h2 class="section-title">${CATEGORY_LABELS[cat]} (${list.length})</h2><div class="grid">${list.map(cardHtml).join("")}</div></section>`;
+      }).join("");
+      container.innerHTML = sections || "<p style='padding:20px'>尚無商品資料。</p>";
+    }
+    function selectSize(id, size) { selectedSize[id] = size; render(); }
+    function addToCart(idx) {
+      const p = PRODUCTS[idx]; if (!p) return;
+      const sizes = Array.isArray(p.sizes) && p.sizes.length ? p.sizes : ["單一尺寸"];
+      const size = selectedSize[p.id] || sizes[0];
+      const existing = cart.find(item => item.id === p.id && item.size === size);
+      if (existing) existing.qty += 1;
+      else cart.push({ id: p.id, sku: p.sku, image: p.image, name: p.name, size, priceTwd: p.priceTwd, qty: 1 });
+      updateCartUI();
+    }
+    function changeQty(index, delta) {
+      if (!cart[index]) return;
+      cart[index].qty += delta;
+      if (cart[index].qty <= 0) cart.splice(index, 1);
+      updateCartUI();
+    }
+    function removeItem(index) { cart.splice(index, 1); updateCartUI(); }
+    function clearCart() { cart.length = 0; updateCartUI(); }
+    function openDrawer() { document.getElementById("drawerBackdrop").classList.add("open"); }
+    function closeDrawer() { document.getElementById("drawerBackdrop").classList.remove("open"); }
+    function handleBackdropClick(event) { if (event.target.id === "drawerBackdrop") closeDrawer(); }
+    function updateCartUI() {
+      const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+      const totalPrice = cart.reduce((sum, item) => sum + item.priceTwd * item.qty, 0);
+      document.getElementById("openCartBtn").textContent = `代購清單 (${totalQty}) · NT$ ${totalPrice.toLocaleString()}`;
+      document.getElementById("drawerTotal").textContent = `NT$ ${totalPrice.toLocaleString()}`;
+      const listEl = document.getElementById("cartItems");
+      if (cart.length === 0) { listEl.innerHTML = `<div class="cart-empty">目前還沒有加入任何商品</div>`; return; }
+      listEl.innerHTML = cart.map((item, idx) => `
+        <div class="cart-item">
+          <div>
+            <div class="cart-item-title">${escapeAttr(item.name)}</div>
+            <div class="cart-item-meta">貨號：${escapeAttr(item.sku)} · 尺寸：${escapeAttr(item.size)}</div>
+            <div class="cart-item-price">NT$ ${(item.priceTwd * item.qty).toLocaleString()}</div>
+          </div>
+          <div class="cart-actions">
+            <button class="qty-btn" onclick="changeQty(${idx}, -1)" aria-label="減少數量">−</button>
+            <span>${item.qty}</span>
+            <button class="qty-btn" onclick="changeQty(${idx}, 1)" aria-label="增加數量">+</button>
+            <button class="remove-btn" onclick="removeItem(${idx})">移除</button>
+          </div>
+        </div>`).join("");
+    }
+    function copyOrderText() {
+      if (cart.length === 0) return alert("代購清單目前是空的！");
+      const totalPrice = cart.reduce((sum, item) => sum + item.priceTwd * item.qty, 0);
+      const lines = cart.map((i, n) => `${n + 1}. ${i.name} [${i.sku}] (${i.image}) - 尺寸: ${i.size} x${i.qty} - NT$ ${(i.priceTwd * i.qty).toLocaleString()}`);
+      const text = `【Petit Bateau 代購訂單】\n${lines.join("\n")}\n\n總計：NT$ ${totalPrice.toLocaleString()}`;
+      navigator.clipboard.writeText(text).then(() => alert("已複製訂購文字！可以直接貼上私訊傳送。"));
+    }
+    render();
+    updateCartUI();
+  </script>
+</body>
+</html>
